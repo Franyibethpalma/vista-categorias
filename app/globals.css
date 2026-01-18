@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@theme {
+  --font-micro: var(--font-microgramma);
+  --font-archivo: var(--font-archivo);
+}
+
+:root {
+  --background: #f7f3f3;
+  --foreground: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: hsl(180, 25%, 94%);
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background-color: #F8F9FA; 
+  font-family: var(--font-archivo); 
+  @font-face {
+  font-family: 'Microgramma';
+  src: url('/fonts/Microgramma.woff') format('woff');
+  font-weight: bold;
+}
+h1 {
+  font-family: 'Microgramma', sans-serif !important;
+}
+}
